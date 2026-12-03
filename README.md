@@ -94,6 +94,16 @@ hfm.ammar06@gmail.com
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=AmmarFareed&theme=tokyonight&hide_border=true&background=10141E)](https://github.com/AmmarFareed)
 
+![Most Used Languages](./profile/top-langs.svg)
+
+### 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmmarFareed/AmmarFareed/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmmarFareed/AmmarFareed/output/github-snake.svg" />
+  <img alt="Snake animation eating my GitHub contributions" src="https://raw.githubusercontent.com/AmmarFareed/AmmarFareed/output/github-snake.svg" width="100%" />
+</picture>
+
 ---
 
 <div align="center">

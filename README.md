@@ -9,7 +9,7 @@ Student Success Instructor Intern [@Metana](https://metana.io/) · Computer Scie
 I build backend, data and cloud software that keeps working once real people depend on it.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ammarfareed.site-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ammarfareed.site)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ammar--fareed06-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-fareed06)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ammar--fareed-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-fareed)
 [![Metana articles](https://img.shields.io/badge/Metana-Articles-111111?style=for-the-badge)](https://metana.io/blog/authors/ammar-fareed)
 
 </div>
@@ -104,7 +104,7 @@ Full list on [ammarfareed.site](https://ammarfareed.site/#lab).
 ## 📫 Connect With Me
 
 - 🌐 Portfolio: **[ammarfareed.site](https://ammarfareed.site)**
-- 💼 LinkedIn: [linkedin.com/in/ammar-fareed06](https://www.linkedin.com/in/ammar-fareed06)
+- 💼 LinkedIn: [linkedin.com/in/ammar-fareed](https://www.linkedin.com/in/ammar-fareed)
 - ✍️ Articles: [metana.io/blog/authors/ammar-fareed](https://metana.io/blog/authors/ammar-fareed)
 - 📧 Email: hfm.ammar06@gmail.com
 

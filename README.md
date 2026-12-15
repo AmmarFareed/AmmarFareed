@@ -2,17 +2,15 @@
 
 # 👋 Hi, I'm Ammar Fareed
 
-### Student Success Instructor [@Metana](https://github.com/Metana-Inc) • IT Student • Full Stack Developer
+### Mohamed Ammar · Software, Cloud & Data
 
-💻 Turning ideas into practical software solutions
-📚 Mentoring students in Software Engineering & reviewing their submissions
-🌱 Currently learning and building with Java, Python, R, SQL & Web Technologies
+Student Success Instructor Intern [@Metana](https://metana.io/) · Computer Science undergraduate at SLIIT City University · Sri Lanka
 
----
+I build backend, data and cloud software that keeps working once real people depend on it.
 
-### 🚀 Currently Focusing On
-
-Full Stack Development • Student Mentorship • System Design • Software Engineering
+[![Portfolio](https://img.shields.io/badge/Portfolio-ammarfareed.site-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ammarfareed.site)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ammar--fareed06-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-fareed06)
+[![Metana articles](https://img.shields.io/badge/Metana-Articles-111111?style=for-the-badge)](https://metana.io/blog/authors/ammar-fareed)
 
 </div>
 
@@ -20,11 +18,35 @@ Full Stack Development • Student Mentorship • System Design • Software Eng
 
 ## 👨‍💻 About Me
 
-- 👨‍🏫 Student Success Instructor at **Metana**, mentoring students and reviewing submissions
-- 🎓 Computing / IT Undergraduate
-- 💡 Enjoy solving real-world problems through technology
-- 🔨 Building projects to strengthen practical development skills
-- 🤝 Strong believer in teamwork, communication, and continuous learning
+- 👨‍🏫 Student Success Instructor Intern at **Metana**: I mentor bootcamp students through Full Stack Development and AI Software Engineering, run biweekly standups, and review their GitHub PRs against marking rubrics
+- 🎓 Completed a **Higher Diploma in Information Technology** at SLIIT City University (Dec 2026); starting a **BSc in Computer Science** (University of Bedfordshire) in 2027
+- ✍️ I write for the [Metana blog](https://metana.io/blog/authors/ammar-fareed)
+- 🌐 Everything I build, learn and certify lands on my portfolio: **[ammarfareed.site](https://ammarfareed.site)**
+- 🗣️ Tamil, English and Sinhala
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Links |
+|---|---|---|
+| **LeafGuard AI** | Diagnoses plant leaf diseases from one photo. MobileNetV2 transfer learning, 38 classes across 14 crops, ~87k training images. | [Demo](https://leafguardairecognition.streamlit.app) · [Code](https://github.com/AmmarFareed/LeafGuard.ai) |
+| **PriceShift** | Inflation calculator: what an amount from any year is worth today, in USD or LKR, including Sri Lanka's 2022 crisis. | [Demo](https://priceshift-vice.vercel.app/) · [Code](https://github.com/AmmarFareed/priceshift) |
+| **Airbnb London Market Analysis** | Data engineering and analytics pipeline over the London Airbnb market. | [Code](https://github.com/AmmarFareed/airbnb-data-engineering-project) |
+| **Workflow HRMS** | Full-stack employee management module, delivered to Merae Global Pvt Ltd. | [Case study](https://ammarfareed.site) |
+
+More case studies (Level Up, DigitalID Nexus and others) are on **[ammarfareed.site](https://ammarfareed.site)**.
+
+---
+
+## 🏅 Recent Certifications
+
+- [AI Fluency for Educators](https://academy.claude.com/verify/f141b04a45978955c525b427924a4006) · Anthropic
+- [Generative AI: From Prompts to Partnership](https://www.linkedin.com/learning/certificates/d5b0d63cc1494f737801753afccf69655c457138c2135bdb1bbf7d5ec522c45e?trk=share_certificate) · LinkedIn Learning
+- [Claude Code 101](https://verify.skilljar.com/c/35k5bdx4e3u6) · [Claude 101](https://verify.skilljar.com/c/eyxfj27ecewz) · [AI Fluency for Students](https://verify.skilljar.com/c/i2o7j9g4scpb) · Anthropic
+- McKinsey Forward Program · Introduction to Git · Python for Beginners (Univ. of Moratuwa)
+
+Full list on [ammarfareed.site](https://ammarfareed.site/#lab).
 
 ---
 
@@ -47,6 +69,11 @@ Full Stack Development • Student Mentorship • System Design • Software Eng
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
+### AI & Data
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
 ### Databases
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -56,6 +83,7 @@ Full Stack Development • Student Mentorship • System Design • Software Eng
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
@@ -64,29 +92,21 @@ Full Stack Development • Student Mentorship • System Design • Software Eng
 
 ---
 
-# 🎯 2026 Goals
-
-- 🚀 Build more real-world software projects
-- 🌐 Deepen full-stack development expertise
-- ☁️ Explore Cloud Computing
-- 👨‍🏫 Grow as a mentor and instructor at Metana
-
----
-
-# 📈 Currently Learning
+## 📈 Currently Learning
 
 - AI Software Engineering
 - Advanced Java
 - System Design
+- ☁️ Cloud Computing
 
 ---
 
-# 📫 Connect With Me
+## 📫 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ammar-fareed)
-
-📧 **Email**
-hfm.ammar06@gmail.com
+- 🌐 Portfolio: **[ammarfareed.site](https://ammarfareed.site)**
+- 💼 LinkedIn: [linkedin.com/in/ammar-fareed06](https://www.linkedin.com/in/ammar-fareed06)
+- ✍️ Articles: [metana.io/blog/authors/ammar-fareed](https://metana.io/blog/authors/ammar-fareed)
+- 📧 Email: hfm.ammar06@gmail.com
 
 ---
 
@@ -109,12 +129,6 @@ hfm.ammar06@gmail.com
 <div align="center">
 
 ![Visitor Count](https://komarev.com/ghpvc/?username=AmmarFareed&style=flat-square&color=8B5CF6&label=VISITORS)
-
-</div>
-
----
-
-<div align="center">
 
 ### ⭐ Thanks for visiting!
 
